@@ -1,0 +1,46 @@
+USE ROLE ACCOUNTADMIN;
+USE WAREHOUSE WH_PRACTICA_ETL;
+USE DATABASE DB_GLOBAL_SALES;
+
+-- 1. Crear el rol regional para el Gerente de México
+CREATE OR REPLACE ROLE ROL_GERENTE_MEXICO;
+SET MI_USUARIO = CURRENT_USER();
+GRANT ROLE ROL_GERENTE_MEXICO TO USER IDENTIFIER($MI_USUARIO);
+GRANT ROLE ROL_GERENTE_MEXICO TO ROLE SYSADMIN;
+
+-- 2. Permisos mínimos (solo lectura en GOLD)
+GRANT USAGE ON WAREHOUSE WH_PRACTICA_ETL TO ROLE ROL_GERENTE_MEXICO;
+GRANT USAGE ON DATABASE DB_GLOBAL_SALES TO ROLE ROL_GERENTE_MEXICO;
+GRANT USAGE ON SCHEMA DB_GLOBAL_SALES.GOLD TO ROLE ROL_GERENTE_MEXICO;
+
+-- 3. Actualizar la vista financiera como SECURE VIEW con filtro dinámico por Rol (RLS)
+CREATE OR REPLACE SECURE VIEW GOLD.VW_KPIS_FINANCIEROS_PAIS AS
+SELECT
+    region,
+    pais,
+    COUNT(DISTINCT id_venta) AS total_registros,
+    SUM(CASE WHEN es_venta = TRUE THEN total_venta ELSE 0 END) AS ventas_brutas,
+    SUM(CASE WHEN es_venta = TRUE AND cancelada = FALSE THEN total_venta ELSE 0 END) AS ventas_netas,
+    SUM(CASE WHEN es_venta = TRUE AND cancelada = TRUE THEN total_venta ELSE 0 END) AS monto_cancelado,
+    ROUND(
+        (COUNT(CASE WHEN cancelada = TRUE THEN 1 END) * 100.0) / NULLIF(COUNT(*), 0),
+        2
+    ) AS tasa_cancelacion_pct
+FROM SILVER.VENTAS_GLOBAL_LIMPIAS
+WHERE
+    -- Los administradores ven todas las regiones; el Gerente de México solo ve Región-Mx
+    CURRENT_ROLE() IN ('ACCOUNTADMIN', 'SYSADMIN')
+    OR (CURRENT_ROLE() = 'ROL_GERENTE_MEXICO' AND region = 'Región-Mx')
+GROUP BY region, pais;
+
+GRANT SELECT ON VIEW GOLD.VW_KPIS_FINANCIEROS_PAIS TO ROLE ROL_GERENTE_MEXICO;
+
+-- 4. Probar RLS (Sombrear este bloque y ejecutar)
+USE SECONDARY ROLES NONE;
+USE ROLE ROL_GERENTE_MEXICO;
+
+--SELECT * FROM GOLD.VW_KPIS_FINANCIEROS_PAIS; -- Solo debe devolver la fila de Región-Mx
+
+-- 5. Restaurar sesión administrativa
+USE ROLE ACCOUNTADMIN;
+USE SECONDARY ROLES ALL;

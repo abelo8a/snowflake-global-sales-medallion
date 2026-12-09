@@ -1,0 +1,1001 @@
+ID_Venta,Fecha_orden,Producto_Categoria,Cantidad,Precio_Unitario,Total,Region,Cliente,Pais,Ciudad,Es_Venta,Cancelada
+V-0001,2026-05-20,Monitor 4K,2,450.0,900.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0002,2026-06-14,Consola Retro,4,350.0,1400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0003,2026-01-31,Consola Retro,5,350.0,1750.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0004,2026-09-07,Laptop Gamer,2,1500.0,3000.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0005,2026-07-15,Consola Retro,3,350.0,1050.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0006,2026-07-22,Teclado Mecanico,1,120.0,120.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0007,2026-01-11,Mouse Inalambrico,3,80.0,240.0,Región-US,Google LLC,USA,New York,false,false
+V-0008,2026-03-28,Consola Retro,1,350.0,350.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0009,2026-03-30,Monitor 4K,3,450.0,1350.0,Región-US,Google LLC,USA,New York,true,true
+V-0010,2026-03-06,Laptop Gamer,1,1500.0,1500.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0011,2026-01-06,Laptop Gamer,4,1500.0,6000.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0012,2026-02-13,Audifonos Pro,1,200.0,200.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0013,2026-01-26,Monitor 4K,1,450.0,450.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0014,2026-01-03,Mouse Inalambrico,1,80.0,80.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0015,2026-03-28,Audifonos Pro,4,200.0,800.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0016,2026-01-14,Laptop Gamer,3,1500.0,4500.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0017,2026-04-23,Monitor 4K,4,450.0,1800.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0018,2026-08-06,Teclado Mecanico,1,120.0,120.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0019,2026-04-21,Monitor 4K,4,450.0,1800.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0020,2026-05-01,Audifonos Pro,1,200.0,200.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0021,2026-08-22,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0022,2026-04-08,Audifonos Pro,5,200.0,1000.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0023,2026-06-16,Audifonos Pro,5,200.0,1000.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0024,2026-01-02,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0025,2026-01-02,Consola Retro,2,350.0,700.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0026,2026-05-05,Monitor 4K,3,450.0,1350.0,Región-US,Google LLC,USA,New York,true,true
+V-0027,2026-06-21,Audifonos Pro,2,200.0,400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0028,2026-07-15,Teclado Mecanico,3,120.0,360.0,Región-US,Google LLC,USA,New York,true,false
+V-0029,2026-01-26,Consola Retro,4,350.0,1400.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0030,2026-05-15,Mouse Inalambrico,1,80.0,80.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0031,2026-03-19,Mouse Inalambrico,5,80.0,400.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0032,2026-08-27,Consola Retro,3,350.0,1050.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0033,2026-07-27,Laptop Gamer,5,1500.0,7500.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0034,2026-02-15,Teclado Mecanico,2,120.0,240.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0035,2026-04-29,Consola Retro,1,350.0,350.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0036,2026-09-16,Teclado Mecanico,2,120.0,240.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0037,2026-06-23,Audifonos Pro,1,200.0,200.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0038,2026-03-12,Audifonos Pro,4,200.0,800.0,Región-US,Google LLC,USA,New York,true,false
+V-0039,2026-07-30,Consola Retro,3,350.0,1050.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0040,2026-03-06,Monitor 4K,5,450.0,2250.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0041,2026-02-25,Consola Retro,3,350.0,1050.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0042,2026-01-23,Teclado Mecanico,1,120.0,120.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0043,2026-01-03,Laptop Gamer,5,1500.0,7500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0044,2026-07-14,Monitor 4K,3,450.0,1350.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0045,2026-03-30,Laptop Gamer,4,1500.0,6000.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0046,2026-06-27,Mouse Inalambrico,5,80.0,400.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0047,2026-01-18,Laptop Gamer,2,1500.0,3000.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0048,2026-05-31,Laptop Gamer,1,1500.0,1500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0049,2026-06-22,Consola Retro,1,350.0,350.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0050,2026-03-06,Consola Retro,4,350.0,1400.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0051,2026-09-14,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0052,2026-04-13,Mouse Inalambrico,5,80.0,400.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0053,2026-03-28,Consola Retro,5,350.0,1750.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0054,2026-07-28,Mouse Inalambrico,1,80.0,80.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0055,2026-09-18,Teclado Mecanico,5,120.0,600.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0056,2026-05-25,Consola Retro,4,350.0,1400.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0057,2026-09-15,Laptop Gamer,5,1500.0,7500.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0058,2026-06-13,Mouse Inalambrico,2,80.0,160.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0059,2026-08-01,Teclado Mecanico,2,120.0,240.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0060,2026-02-16,Monitor 4K,4,450.0,1800.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0061,2026-07-06,Monitor 4K,2,450.0,900.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0062,2026-05-07,Audifonos Pro,3,200.0,600.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0063,2026-08-24,Teclado Mecanico,5,120.0,600.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0064,2026-03-05,Teclado Mecanico,1,120.0,120.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0065,2026-04-03,Mouse Inalambrico,1,80.0,80.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0066,2026-05-06,Teclado Mecanico,4,120.0,480.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,true
+V-0067,2026-02-15,Mouse Inalambrico,3,80.0,240.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0068,2026-04-19,Laptop Gamer,2,1500.0,3000.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0069,2026-07-29,Audifonos Pro,2,200.0,400.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0070,2026-01-16,Laptop Gamer,5,1500.0,7500.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0071,2026-06-28,Consola Retro,2,350.0,700.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0072,2026-01-05,Teclado Mecanico,4,120.0,480.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0073,2026-08-01,Consola Retro,3,350.0,1050.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0074,2026-07-12,Teclado Mecanico,1,120.0,120.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0075,2026-09-02,Consola Retro,2,350.0,700.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0076,2026-07-07,Laptop Gamer,5,1500.0,7500.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0077,2026-07-07,Consola Retro,1,350.0,350.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0078,2026-04-09,Laptop Gamer,2,1500.0,3000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0079,2026-03-31,Audifonos Pro,3,200.0,600.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0080,2026-03-21,Audifonos Pro,5,200.0,1000.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0081,2026-06-22,Monitor 4K,4,450.0,1800.0,Región-US,Google LLC,USA,New York,true,false
+V-0082,2026-06-06,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0083,2026-04-09,Teclado Mecanico,4,120.0,480.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0084,2026-02-11,Mouse Inalambrico,1,80.0,80.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0085,2026-09-14,Teclado Mecanico,5,120.0,600.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0086,2026-03-12,Audifonos Pro,1,200.0,200.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0087,2026-02-15,Audifonos Pro,5,200.0,1000.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0088,2026-04-01,Mouse Inalambrico,1,80.0,80.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0089,2026-06-26,Monitor 4K,3,450.0,1350.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0090,2026-02-28,Consola Retro,4,350.0,1400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0091,2026-07-16,Monitor 4K,3,450.0,1350.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0092,2026-01-25,Mouse Inalambrico,5,80.0,400.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0093,2026-04-30,Laptop Gamer,2,1500.0,3000.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0094,2026-02-22,Consola Retro,3,350.0,1050.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0095,2026-07-28,Laptop Gamer,3,1500.0,4500.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0096,2026-07-05,Teclado Mecanico,5,120.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0097,2026-05-03,Laptop Gamer,5,1500.0,7500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0098,2026-03-11,Laptop Gamer,2,1500.0,3000.0,Región-US,Microsoft Corp,USA,Chicago,true,true
+V-0099,2026-09-08,Laptop Gamer,5,1500.0,7500.0,Región-US,Google LLC,USA,New York,true,true
+V-0100,2026-08-16,Consola Retro,5,350.0,1750.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0101,2026-07-05,Audifonos Pro,1,200.0,200.0,Región-US,Google LLC,USA,New York,false,true
+V-0102,2026-03-10,Consola Retro,2,350.0,700.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0103,2026-05-15,Laptop Gamer,2,1500.0,3000.0,Región-US,Google LLC,USA,New York,false,false
+V-0104,2026-08-18,Consola Retro,2,350.0,700.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0105,2026-05-31,Mouse Inalambrico,2,80.0,160.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0106,2026-03-18,Mouse Inalambrico,3,80.0,240.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0107,2026-04-18,Consola Retro,2,350.0,700.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0108,2026-09-08,Audifonos Pro,4,200.0,800.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0109,2026-05-03,Mouse Inalambrico,3,80.0,240.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0110,2026-07-01,Laptop Gamer,2,1500.0,3000.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0111,2026-09-07,Mouse Inalambrico,1,80.0,80.0,Región-US,Google LLC,USA,New York,true,true
+V-0112,2026-05-11,Laptop Gamer,4,1500.0,6000.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0113,2026-03-29,Laptop Gamer,2,1500.0,3000.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0114,2026-04-26,Monitor 4K,2,450.0,900.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0115,2026-09-09,Consola Retro,4,350.0,1400.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0116,2026-01-31,Monitor 4K,2,450.0,900.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0117,2026-09-08,Consola Retro,2,350.0,700.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0118,2026-07-23,Audifonos Pro,1,200.0,200.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0119,2026-01-10,Mouse Inalambrico,2,80.0,160.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,true
+V-0120,2026-01-20,Mouse Inalambrico,4,80.0,320.0,Región-US,Google LLC,USA,New York,false,false
+V-0121,2026-06-22,Consola Retro,2,350.0,700.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0122,2026-08-12,Mouse Inalambrico,5,80.0,400.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0123,2026-03-17,Monitor 4K,2,450.0,900.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0124,2026-01-20,Laptop Gamer,4,1500.0,6000.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0125,2026-05-19,Monitor 4K,1,450.0,450.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0126,2026-09-06,Consola Retro,2,350.0,700.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,true
+V-0127,2026-05-22,Laptop Gamer,1,1500.0,1500.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0128,2026-03-25,Monitor 4K,4,450.0,1800.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0129,2026-01-06,Mouse Inalambrico,5,80.0,400.0,Región-US,Amazon Web Services,USA,Seattle,true,true
+V-0130,2026-04-16,Audifonos Pro,3,200.0,600.0,Región-US,Google LLC,USA,New York,false,false
+V-0131,2026-06-12,Consola Retro,1,350.0,350.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0132,2026-08-31,Monitor 4K,3,450.0,1350.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0133,2026-01-29,Teclado Mecanico,1,120.0,120.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0134,2026-02-12,Audifonos Pro,3,200.0,600.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0135,2026-06-18,Teclado Mecanico,4,120.0,480.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0136,2026-06-04,Teclado Mecanico,4,120.0,480.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0137,2026-02-12,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0138,2026-02-06,Laptop Gamer,4,1500.0,6000.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0139,2026-04-12,Consola Retro,4,350.0,1400.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0140,2026-05-14,Mouse Inalambrico,2,80.0,160.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0141,2026-07-07,Audifonos Pro,4,200.0,800.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0142,2026-07-09,Teclado Mecanico,5,120.0,600.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0143,2026-01-17,Laptop Gamer,1,1500.0,1500.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0144,2026-07-29,Teclado Mecanico,4,120.0,480.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0145,2026-02-13,Consola Retro,3,350.0,1050.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0146,2026-04-30,Monitor 4K,5,450.0,2250.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0147,2026-05-09,Consola Retro,3,350.0,1050.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0148,2026-06-26,Laptop Gamer,1,1500.0,1500.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0149,2026-08-21,Monitor 4K,1,450.0,450.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0150,2026-01-13,Mouse Inalambrico,5,80.0,400.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0151,2026-01-04,Monitor 4K,3,450.0,1350.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0152,2026-06-30,Audifonos Pro,5,200.0,1000.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0153,2026-04-10,Consola Retro,3,350.0,1050.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0154,2026-01-05,Laptop Gamer,4,1500.0,6000.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0155,2026-04-30,Monitor 4K,5,450.0,2250.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0156,2026-08-07,Teclado Mecanico,1,120.0,120.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0157,2026-02-11,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,true,true
+V-0158,2026-05-02,Mouse Inalambrico,5,80.0,400.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0159,2026-09-02,Consola Retro,1,350.0,350.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0160,2026-07-21,Teclado Mecanico,5,120.0,600.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0161,2026-09-13,Monitor 4K,2,450.0,900.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0162,2026-05-13,Laptop Gamer,2,1500.0,3000.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0163,2026-04-29,Mouse Inalambrico,5,80.0,400.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0164,2026-08-28,Teclado Mecanico,5,120.0,600.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0165,2026-03-16,Mouse Inalambrico,2,80.0,160.0,Región-US,Google LLC,USA,New York,false,false
+V-0166,2026-07-21,Teclado Mecanico,4,120.0,480.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0167,2026-01-18,Mouse Inalambrico,2,80.0,160.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0168,2026-01-04,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,true,false
+V-0169,2026-07-20,Monitor 4K,5,450.0,2250.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0170,2026-02-03,Audifonos Pro,1,200.0,200.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0171,2026-05-22,Laptop Gamer,3,1500.0,4500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0172,2026-09-07,Teclado Mecanico,3,120.0,360.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0173,2026-03-09,Laptop Gamer,3,1500.0,4500.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0174,2026-05-10,Audifonos Pro,5,200.0,1000.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0175,2026-04-28,Monitor 4K,3,450.0,1350.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0176,2026-07-25,Monitor 4K,5,450.0,2250.0,Región-US,Google LLC,USA,New York,false,false
+V-0177,2026-05-05,Mouse Inalambrico,3,80.0,240.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0178,2026-02-01,Consola Retro,3,350.0,1050.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0179,2026-06-28,Consola Retro,4,350.0,1400.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0180,2026-05-08,Consola Retro,1,350.0,350.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0181,2026-04-08,Teclado Mecanico,1,120.0,120.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0182,2026-01-29,Monitor 4K,1,450.0,450.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0183,2026-05-13,Consola Retro,3,350.0,1050.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0184,2026-02-28,Audifonos Pro,5,200.0,1000.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0185,2026-08-12,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0186,2026-02-09,Monitor 4K,2,450.0,900.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0187,2026-01-27,Mouse Inalambrico,4,80.0,320.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0188,2026-06-21,Consola Retro,2,350.0,700.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0189,2026-09-12,Audifonos Pro,4,200.0,800.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0190,2026-04-15,Consola Retro,3,350.0,1050.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0191,2026-07-06,Mouse Inalambrico,1,80.0,80.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0192,2026-05-07,Audifonos Pro,5,200.0,1000.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0193,2026-02-25,Audifonos Pro,5,200.0,1000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0194,2026-05-13,Consola Retro,4,350.0,1400.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0195,2026-03-01,Monitor 4K,1,450.0,450.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0196,2026-06-26,Mouse Inalambrico,1,80.0,80.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0197,2026-04-25,Mouse Inalambrico,5,80.0,400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0198,2026-09-10,Laptop Gamer,3,1500.0,4500.0,Región-US,Google LLC,USA,New York,false,false
+V-0199,2026-03-20,Audifonos Pro,3,200.0,600.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0200,2026-07-30,Laptop Gamer,2,1500.0,3000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0201,2026-05-25,Monitor 4K,4,450.0,1800.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0202,2026-02-15,Mouse Inalambrico,4,80.0,320.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0203,2026-07-18,Mouse Inalambrico,5,80.0,400.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0204,2026-03-07,Mouse Inalambrico,3,80.0,240.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0205,2026-01-20,Audifonos Pro,1,200.0,200.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0206,2026-08-10,Audifonos Pro,4,200.0,800.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0207,2026-06-26,Mouse Inalambrico,4,80.0,320.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0208,2026-05-07,Teclado Mecanico,2,120.0,240.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0209,2026-01-18,Mouse Inalambrico,5,80.0,400.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0210,2026-03-23,Mouse Inalambrico,2,80.0,160.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0211,2026-06-02,Audifonos Pro,2,200.0,400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0212,2026-05-12,Laptop Gamer,2,1500.0,3000.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0213,2026-03-10,Consola Retro,5,350.0,1750.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0214,2026-08-21,Laptop Gamer,5,1500.0,7500.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0215,2026-06-08,Mouse Inalambrico,3,80.0,240.0,Región-US,Google LLC,USA,New York,false,false
+V-0216,2026-01-20,Laptop Gamer,4,1500.0,6000.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0217,2026-03-11,Consola Retro,1,350.0,350.0,Región-US,Amazon Web Services,USA,Seattle,true,true
+V-0218,2026-03-08,Monitor 4K,1,450.0,450.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0219,2026-05-15,Teclado Mecanico,5,120.0,600.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0220,2026-03-04,Audifonos Pro,3,200.0,600.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0221,2026-05-28,Audifonos Pro,2,200.0,400.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0222,2026-09-08,Laptop Gamer,2,1500.0,3000.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0223,2026-07-09,Mouse Inalambrico,4,80.0,320.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0224,2026-06-08,Monitor 4K,1,450.0,450.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0225,2026-04-11,Monitor 4K,1,450.0,450.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0226,2026-05-01,Teclado Mecanico,5,120.0,600.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0227,2026-05-29,Audifonos Pro,2,200.0,400.0,Región-JP,Sony Corporation,Japan,Tokyo,true,true
+V-0228,2026-04-18,Mouse Inalambrico,4,80.0,320.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0229,2026-09-15,Laptop Gamer,2,1500.0,3000.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0230,2026-07-16,Laptop Gamer,1,1500.0,1500.0,Región-US,Google LLC,USA,New York,false,false
+V-0231,2026-05-09,Consola Retro,4,350.0,1400.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0232,2026-01-18,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,false,true
+V-0233,2026-02-23,Mouse Inalambrico,3,80.0,240.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0234,2026-07-23,Teclado Mecanico,1,120.0,120.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0235,2026-09-17,Audifonos Pro,5,200.0,1000.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0236,2026-03-12,Audifonos Pro,2,200.0,400.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0237,2026-08-19,Teclado Mecanico,5,120.0,600.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0238,2026-05-14,Audifonos Pro,4,200.0,800.0,Región-US,Google LLC,USA,New York,false,true
+V-0239,2026-08-04,Monitor 4K,4,450.0,1800.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0240,2026-07-19,Audifonos Pro,2,200.0,400.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0241,2026-06-12,Teclado Mecanico,3,120.0,360.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0242,2026-01-05,Teclado Mecanico,3,120.0,360.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0243,2026-03-06,Laptop Gamer,4,1500.0,6000.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0244,2026-05-06,Laptop Gamer,2,1500.0,3000.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0245,2026-01-21,Mouse Inalambrico,4,80.0,320.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0246,2026-01-15,Monitor 4K,5,450.0,2250.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0247,2026-01-24,Mouse Inalambrico,4,80.0,320.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,true
+V-0248,2026-01-13,Laptop Gamer,5,1500.0,7500.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0249,2026-09-15,Laptop Gamer,1,1500.0,1500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0250,2026-09-12,Monitor 4K,4,450.0,1800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0251,2026-01-13,Teclado Mecanico,5,120.0,600.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0252,2026-04-25,Laptop Gamer,1,1500.0,1500.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0253,2026-07-14,Audifonos Pro,2,200.0,400.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0254,2026-07-15,Teclado Mecanico,3,120.0,360.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0255,2026-06-26,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,false,true
+V-0256,2026-04-03,Consola Retro,4,350.0,1400.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0257,2026-02-20,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0258,2026-05-30,Audifonos Pro,1,200.0,200.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0259,2026-08-09,Monitor 4K,1,450.0,450.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0260,2026-01-27,Consola Retro,4,350.0,1400.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0261,2026-01-28,Consola Retro,5,350.0,1750.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0262,2026-07-23,Teclado Mecanico,4,120.0,480.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0263,2026-06-20,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0264,2026-07-15,Consola Retro,4,350.0,1400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0265,2026-02-05,Audifonos Pro,4,200.0,800.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0266,2026-04-25,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0267,2026-01-11,Laptop Gamer,4,1500.0,6000.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0268,2026-09-16,Audifonos Pro,3,200.0,600.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0269,2026-03-16,Mouse Inalambrico,2,80.0,160.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0270,2026-05-23,Laptop Gamer,1,1500.0,1500.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0271,2026-08-16,Consola Retro,5,350.0,1750.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0272,2026-01-21,Consola Retro,3,350.0,1050.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0273,2026-08-28,Teclado Mecanico,5,120.0,600.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0274,2026-01-07,Consola Retro,5,350.0,1750.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0275,2026-01-17,Audifonos Pro,4,200.0,800.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0276,2026-08-11,Consola Retro,1,350.0,350.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0277,2026-05-30,Consola Retro,3,350.0,1050.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0278,2026-05-09,Audifonos Pro,1,200.0,200.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0279,2026-09-11,Laptop Gamer,1,1500.0,1500.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0280,2026-01-22,Consola Retro,1,350.0,350.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0281,2026-02-13,Audifonos Pro,2,200.0,400.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0282,2026-07-27,Mouse Inalambrico,3,80.0,240.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0283,2026-01-21,Monitor 4K,4,450.0,1800.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0284,2026-01-16,Laptop Gamer,4,1500.0,6000.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0285,2026-07-05,Mouse Inalambrico,3,80.0,240.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0286,2026-05-21,Mouse Inalambrico,1,80.0,80.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0287,2026-08-24,Monitor 4K,1,450.0,450.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0288,2026-04-21,Laptop Gamer,2,1500.0,3000.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0289,2026-01-04,Monitor 4K,4,450.0,1800.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0290,2026-08-08,Laptop Gamer,5,1500.0,7500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0291,2026-04-01,Teclado Mecanico,5,120.0,600.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0292,2026-08-07,Teclado Mecanico,4,120.0,480.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0293,2026-08-10,Laptop Gamer,3,1500.0,4500.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0294,2026-07-19,Mouse Inalambrico,4,80.0,320.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0295,2026-02-27,Mouse Inalambrico,3,80.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0296,2026-08-19,Consola Retro,4,350.0,1400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0297,2026-09-07,Audifonos Pro,2,200.0,400.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0298,2026-09-03,Audifonos Pro,2,200.0,400.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0299,2026-03-08,Audifonos Pro,5,200.0,1000.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0300,2026-03-29,Audifonos Pro,2,200.0,400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0301,2026-09-06,Audifonos Pro,1,200.0,200.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0302,2026-08-24,Mouse Inalambrico,5,80.0,400.0,Región-US,Google LLC,USA,New York,false,true
+V-0303,2026-06-28,Audifonos Pro,5,200.0,1000.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0304,2026-06-10,Mouse Inalambrico,1,80.0,80.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0305,2026-03-20,Audifonos Pro,5,200.0,1000.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0306,2026-03-08,Consola Retro,2,350.0,700.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0307,2026-07-11,Audifonos Pro,5,200.0,1000.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0308,2026-02-27,Mouse Inalambrico,4,80.0,320.0,Región-US,Microsoft Corp,USA,Chicago,true,true
+V-0309,2026-04-04,Teclado Mecanico,5,120.0,600.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0310,2026-05-05,Laptop Gamer,4,1500.0,6000.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0311,2026-03-31,Laptop Gamer,1,1500.0,1500.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0312,2026-01-24,Audifonos Pro,3,200.0,600.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0313,2026-06-16,Teclado Mecanico,1,120.0,120.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0314,2026-01-11,Mouse Inalambrico,5,80.0,400.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0315,2026-03-03,Mouse Inalambrico,1,80.0,80.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0316,2026-07-16,Audifonos Pro,1,200.0,200.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0317,2026-02-14,Teclado Mecanico,3,120.0,360.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0318,2026-01-26,Consola Retro,1,350.0,350.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0319,2026-01-17,Teclado Mecanico,5,120.0,600.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0320,2026-05-14,Monitor 4K,1,450.0,450.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0321,2026-05-04,Consola Retro,4,350.0,1400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0322,2026-05-29,Teclado Mecanico,2,120.0,240.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0323,2026-07-30,Mouse Inalambrico,4,80.0,320.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0324,2026-07-27,Audifonos Pro,1,200.0,200.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0325,2026-01-03,Audifonos Pro,1,200.0,200.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0326,2026-07-25,Mouse Inalambrico,3,80.0,240.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0327,2026-07-29,Audifonos Pro,2,200.0,400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0328,2026-01-23,Mouse Inalambrico,2,80.0,160.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0329,2026-03-17,Audifonos Pro,5,200.0,1000.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0330,2026-08-02,Teclado Mecanico,4,120.0,480.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0331,2026-08-16,Monitor 4K,2,450.0,900.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0332,2026-02-17,Mouse Inalambrico,3,80.0,240.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0333,2026-05-13,Mouse Inalambrico,4,80.0,320.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0334,2026-02-25,Audifonos Pro,5,200.0,1000.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0335,2026-09-12,Audifonos Pro,1,200.0,200.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0336,2026-07-01,Laptop Gamer,4,1500.0,6000.0,Región-JP,Sony Corporation,Japan,Tokyo,true,true
+V-0337,2026-02-12,Teclado Mecanico,2,120.0,240.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0338,2026-04-23,Teclado Mecanico,1,120.0,120.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0339,2026-03-17,Laptop Gamer,3,1500.0,4500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0340,2026-08-25,Mouse Inalambrico,1,80.0,80.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0341,2026-06-10,Consola Retro,1,350.0,350.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0342,2026-09-11,Mouse Inalambrico,1,80.0,80.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0343,2026-08-12,Laptop Gamer,2,1500.0,3000.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0344,2026-01-27,Mouse Inalambrico,5,80.0,400.0,Región-US,Google LLC,USA,New York,true,true
+V-0345,2026-08-02,Mouse Inalambrico,4,80.0,320.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0346,2026-02-27,Laptop Gamer,3,1500.0,4500.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0347,2026-05-29,Monitor 4K,2,450.0,900.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0348,2026-06-23,Consola Retro,5,350.0,1750.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0349,2026-06-12,Monitor 4K,5,450.0,2250.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0350,2026-06-23,Monitor 4K,3,450.0,1350.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0351,2026-02-02,Consola Retro,5,350.0,1750.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0352,2026-08-21,Laptop Gamer,4,1500.0,6000.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0353,2026-03-18,Laptop Gamer,5,1500.0,7500.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0354,2026-09-15,Consola Retro,5,350.0,1750.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0355,2026-07-21,Mouse Inalambrico,2,80.0,160.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0356,2026-02-21,Teclado Mecanico,2,120.0,240.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0357,2026-04-09,Audifonos Pro,5,200.0,1000.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0358,2026-03-07,Audifonos Pro,5,200.0,1000.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0359,2026-08-13,Mouse Inalambrico,3,80.0,240.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0360,2026-08-31,Monitor 4K,2,450.0,900.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0361,2026-04-03,Monitor 4K,5,450.0,2250.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0362,2026-03-05,Consola Retro,5,350.0,1750.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0363,2026-06-24,Audifonos Pro,3,200.0,600.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0364,2026-06-16,Teclado Mecanico,3,120.0,360.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0365,2026-07-25,Teclado Mecanico,5,120.0,600.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0366,2026-08-09,Teclado Mecanico,4,120.0,480.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0367,2026-01-01,Monitor 4K,3,450.0,1350.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0368,2026-02-09,Consola Retro,2,350.0,700.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0369,2026-03-13,Monitor 4K,5,450.0,2250.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0370,2026-07-15,Consola Retro,2,350.0,700.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0371,2026-06-29,Laptop Gamer,1,1500.0,1500.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0372,2026-03-03,Monitor 4K,3,450.0,1350.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0373,2026-08-11,Audifonos Pro,4,200.0,800.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0374,2026-04-18,Consola Retro,1,350.0,350.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0375,2026-05-22,Monitor 4K,4,450.0,1800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0376,2026-04-26,Audifonos Pro,5,200.0,1000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0377,2026-05-12,Teclado Mecanico,4,120.0,480.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0378,2026-01-22,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0379,2026-01-18,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0380,2026-09-10,Monitor 4K,3,450.0,1350.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0381,2026-03-31,Audifonos Pro,4,200.0,800.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0382,2026-01-16,Consola Retro,2,350.0,700.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0383,2026-04-19,Monitor 4K,2,450.0,900.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0384,2026-04-18,Mouse Inalambrico,1,80.0,80.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0385,2026-05-06,Audifonos Pro,3,200.0,600.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0386,2026-05-11,Laptop Gamer,3,1500.0,4500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0387,2026-03-06,Laptop Gamer,5,1500.0,7500.0,Región-US,Google LLC,USA,New York,false,true
+V-0388,2026-09-13,Teclado Mecanico,3,120.0,360.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0389,2026-09-13,Teclado Mecanico,4,120.0,480.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0390,2026-09-05,Monitor 4K,2,450.0,900.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0391,2026-07-21,Audifonos Pro,4,200.0,800.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0392,2026-07-13,Monitor 4K,4,450.0,1800.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0393,2026-01-05,Consola Retro,5,350.0,1750.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0394,2026-07-18,Audifonos Pro,1,200.0,200.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0395,2026-07-27,Laptop Gamer,3,1500.0,4500.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0396,2026-03-01,Audifonos Pro,5,200.0,1000.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0397,2026-04-01,Consola Retro,4,350.0,1400.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0398,2026-03-29,Consola Retro,5,350.0,1750.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0399,2026-05-05,Audifonos Pro,4,200.0,800.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0400,2026-03-04,Audifonos Pro,5,200.0,1000.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0401,2026-09-15,Mouse Inalambrico,4,80.0,320.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0402,2026-07-04,Laptop Gamer,3,1500.0,4500.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0403,2026-09-09,Teclado Mecanico,3,120.0,360.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0404,2026-04-07,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0405,2026-05-03,Monitor 4K,4,450.0,1800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0406,2026-04-28,Monitor 4K,5,450.0,2250.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0407,2026-01-09,Laptop Gamer,4,1500.0,6000.0,Región-US,Google LLC,USA,New York,false,false
+V-0408,2026-09-12,Laptop Gamer,4,1500.0,6000.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0409,2026-07-26,Audifonos Pro,4,200.0,800.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0410,2026-02-07,Teclado Mecanico,3,120.0,360.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0411,2026-04-02,Teclado Mecanico,2,120.0,240.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0412,2026-04-13,Audifonos Pro,1,200.0,200.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0413,2026-07-03,Monitor 4K,1,450.0,450.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0414,2026-01-12,Monitor 4K,1,450.0,450.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0415,2026-05-08,Laptop Gamer,4,1500.0,6000.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0416,2026-06-23,Audifonos Pro,1,200.0,200.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0417,2026-06-21,Consola Retro,5,350.0,1750.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0418,2026-08-13,Teclado Mecanico,4,120.0,480.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0419,2026-08-17,Teclado Mecanico,1,120.0,120.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0420,2026-09-04,Laptop Gamer,1,1500.0,1500.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0421,2026-03-27,Consola Retro,3,350.0,1050.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0422,2026-03-16,Mouse Inalambrico,3,80.0,240.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0423,2026-06-17,Audifonos Pro,5,200.0,1000.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0424,2026-03-25,Laptop Gamer,3,1500.0,4500.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0425,2026-05-26,Audifonos Pro,5,200.0,1000.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0426,2026-09-01,Audifonos Pro,2,200.0,400.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0427,2026-07-04,Teclado Mecanico,3,120.0,360.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0428,2026-06-09,Audifonos Pro,1,200.0,200.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0429,2026-06-26,Audifonos Pro,3,200.0,600.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0430,2026-04-17,Audifonos Pro,5,200.0,1000.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0431,2026-08-25,Consola Retro,3,350.0,1050.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0432,2026-03-05,Monitor 4K,4,450.0,1800.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0433,2026-05-29,Laptop Gamer,4,1500.0,6000.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0434,2026-05-29,Laptop Gamer,3,1500.0,4500.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0435,2026-01-03,Audifonos Pro,2,200.0,400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0436,2026-04-26,Teclado Mecanico,5,120.0,600.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0437,2026-02-01,Monitor 4K,1,450.0,450.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0438,2026-03-14,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0439,2026-07-12,Laptop Gamer,1,1500.0,1500.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0440,2026-05-20,Consola Retro,3,350.0,1050.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0441,2026-01-29,Audifonos Pro,5,200.0,1000.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0442,2026-02-23,Consola Retro,5,350.0,1750.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0443,2026-07-13,Monitor 4K,3,450.0,1350.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0444,2026-05-11,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0445,2026-07-01,Consola Retro,4,350.0,1400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0446,2026-03-26,Monitor 4K,5,450.0,2250.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0447,2026-02-23,Mouse Inalambrico,4,80.0,320.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0448,2026-01-17,Consola Retro,2,350.0,700.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0449,2026-07-08,Monitor 4K,1,450.0,450.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0450,2026-02-22,Audifonos Pro,2,200.0,400.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0451,2026-02-22,Laptop Gamer,1,1500.0,1500.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0452,2026-08-28,Audifonos Pro,4,200.0,800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0453,2026-06-29,Mouse Inalambrico,2,80.0,160.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0454,2026-05-20,Monitor 4K,1,450.0,450.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0455,2026-06-09,Mouse Inalambrico,5,80.0,400.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0456,2026-09-05,Mouse Inalambrico,4,80.0,320.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0457,2026-08-19,Consola Retro,3,350.0,1050.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0458,2026-03-21,Monitor 4K,4,450.0,1800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0459,2026-05-09,Teclado Mecanico,3,120.0,360.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0460,2026-08-19,Consola Retro,5,350.0,1750.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0461,2026-01-13,Teclado Mecanico,3,120.0,360.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0462,2026-07-09,Mouse Inalambrico,4,80.0,320.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0463,2026-05-19,Mouse Inalambrico,2,80.0,160.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0464,2026-03-23,Laptop Gamer,1,1500.0,1500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0465,2026-01-18,Teclado Mecanico,2,120.0,240.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0466,2026-04-26,Consola Retro,1,350.0,350.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0467,2026-03-19,Consola Retro,2,350.0,700.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0468,2026-06-30,Mouse Inalambrico,2,80.0,160.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0469,2026-07-15,Mouse Inalambrico,1,80.0,80.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0470,2026-08-19,Laptop Gamer,1,1500.0,1500.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0471,2026-06-29,Teclado Mecanico,5,120.0,600.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0472,2026-07-08,Audifonos Pro,3,200.0,600.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0473,2026-08-03,Monitor 4K,5,450.0,2250.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0474,2026-01-31,Teclado Mecanico,4,120.0,480.0,Región-US,Microsoft Corp,USA,Chicago,true,true
+V-0475,2026-04-09,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0476,2026-02-13,Monitor 4K,4,450.0,1800.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0477,2026-01-10,Laptop Gamer,4,1500.0,6000.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0478,2026-05-27,Monitor 4K,4,450.0,1800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0479,2026-05-09,Mouse Inalambrico,5,80.0,400.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0480,2026-04-21,Laptop Gamer,3,1500.0,4500.0,Región-US,Google LLC,USA,New York,false,true
+V-0481,2026-07-13,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0482,2026-03-08,Teclado Mecanico,5,120.0,600.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0483,2026-08-10,Consola Retro,1,350.0,350.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0484,2026-01-06,Mouse Inalambrico,1,80.0,80.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0485,2026-07-08,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0486,2026-02-27,Monitor 4K,1,450.0,450.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0487,2026-03-15,Laptop Gamer,3,1500.0,4500.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0488,2026-08-01,Mouse Inalambrico,4,80.0,320.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0489,2026-02-11,Monitor 4K,1,450.0,450.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0490,2026-08-11,Monitor 4K,3,450.0,1350.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0491,2026-05-14,Teclado Mecanico,3,120.0,360.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0492,2026-04-27,Mouse Inalambrico,1,80.0,80.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0493,2026-08-19,Teclado Mecanico,4,120.0,480.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0494,2026-06-28,Monitor 4K,2,450.0,900.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0495,2026-01-26,Mouse Inalambrico,3,80.0,240.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0496,2026-02-02,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0497,2026-04-12,Laptop Gamer,4,1500.0,6000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0498,2026-01-31,Audifonos Pro,2,200.0,400.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0499,2026-06-13,Consola Retro,5,350.0,1750.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0500,2026-01-06,Laptop Gamer,1,1500.0,1500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0501,2026-03-13,Mouse Inalambrico,1,80.0,80.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0502,2026-09-10,Mouse Inalambrico,4,80.0,320.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0503,2026-02-23,Consola Retro,5,350.0,1750.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0504,2026-07-15,Monitor 4K,5,450.0,2250.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0505,2026-07-01,Mouse Inalambrico,2,80.0,160.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0506,2026-07-23,Mouse Inalambrico,2,80.0,160.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0507,2026-08-10,Mouse Inalambrico,1,80.0,80.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0508,2026-03-23,Laptop Gamer,1,1500.0,1500.0,Región-US,Google LLC,USA,New York,false,true
+V-0509,2026-08-01,Teclado Mecanico,3,120.0,360.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0510,2026-06-24,Audifonos Pro,3,200.0,600.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0511,2026-08-27,Teclado Mecanico,3,120.0,360.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0512,2026-02-27,Monitor 4K,4,450.0,1800.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0513,2026-02-14,Teclado Mecanico,4,120.0,480.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0514,2026-08-29,Teclado Mecanico,4,120.0,480.0,Región-US,Google LLC,USA,New York,true,false
+V-0515,2026-03-29,Mouse Inalambrico,1,80.0,80.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0516,2026-02-05,Monitor 4K,3,450.0,1350.0,Región-US,Google LLC,USA,New York,true,true
+V-0517,2026-07-20,Audifonos Pro,3,200.0,600.0,Región-US,Amazon Web Services,USA,Seattle,true,true
+V-0518,2026-08-19,Consola Retro,4,350.0,1400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0519,2026-05-04,Teclado Mecanico,4,120.0,480.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0520,2026-03-03,Consola Retro,2,350.0,700.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0521,2026-09-12,Laptop Gamer,5,1500.0,7500.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0522,2026-09-06,Consola Retro,2,350.0,700.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0523,2026-08-08,Laptop Gamer,4,1500.0,6000.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0524,2026-07-08,Laptop Gamer,1,1500.0,1500.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0525,2026-03-01,Teclado Mecanico,4,120.0,480.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0526,2026-04-04,Audifonos Pro,4,200.0,800.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0527,2026-06-22,Monitor 4K,1,450.0,450.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0528,2026-08-15,Teclado Mecanico,4,120.0,480.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0529,2026-03-22,Audifonos Pro,4,200.0,800.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0530,2026-08-13,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0531,2026-01-14,Teclado Mecanico,2,120.0,240.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0532,2026-01-03,Audifonos Pro,3,200.0,600.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0533,2026-04-01,Teclado Mecanico,3,120.0,360.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0534,2026-04-20,Teclado Mecanico,1,120.0,120.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0535,2026-07-13,Laptop Gamer,5,1500.0,7500.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0536,2026-05-16,Teclado Mecanico,4,120.0,480.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0537,2026-04-03,Consola Retro,1,350.0,350.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0538,2026-07-14,Consola Retro,1,350.0,350.0,Región-US,Google LLC,USA,New York,false,false
+V-0539,2026-09-10,Consola Retro,5,350.0,1750.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0540,2026-05-04,Mouse Inalambrico,4,80.0,320.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0541,2026-08-20,Consola Retro,3,350.0,1050.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0542,2026-03-10,Teclado Mecanico,4,120.0,480.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0543,2026-01-05,Laptop Gamer,4,1500.0,6000.0,Región-US,Google LLC,USA,New York,false,false
+V-0544,2026-01-03,Consola Retro,5,350.0,1750.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0545,2026-07-05,Consola Retro,4,350.0,1400.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0546,2026-03-04,Teclado Mecanico,1,120.0,120.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0547,2026-07-31,Teclado Mecanico,3,120.0,360.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0548,2026-02-15,Monitor 4K,2,450.0,900.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0549,2026-04-03,Monitor 4K,2,450.0,900.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0550,2026-06-23,Audifonos Pro,1,200.0,200.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0551,2026-03-17,Laptop Gamer,5,1500.0,7500.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0552,2026-07-30,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0553,2026-04-04,Teclado Mecanico,4,120.0,480.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0554,2026-07-28,Laptop Gamer,1,1500.0,1500.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0555,2026-07-05,Monitor 4K,3,450.0,1350.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0556,2026-03-09,Consola Retro,5,350.0,1750.0,Región-US,Google LLC,USA,New York,true,false
+V-0557,2026-09-09,Mouse Inalambrico,3,80.0,240.0,Región-US,Google LLC,USA,New York,true,true
+V-0558,2026-02-22,Audifonos Pro,2,200.0,400.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0559,2026-03-28,Consola Retro,3,350.0,1050.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0560,2026-06-25,Consola Retro,5,350.0,1750.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0561,2026-02-01,Consola Retro,2,350.0,700.0,Región-US,Google LLC,USA,New York,true,false
+V-0562,2026-09-11,Consola Retro,5,350.0,1750.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0563,2026-03-08,Mouse Inalambrico,5,80.0,400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0564,2026-03-21,Mouse Inalambrico,2,80.0,160.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0565,2026-02-22,Mouse Inalambrico,1,80.0,80.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0566,2026-07-17,Mouse Inalambrico,4,80.0,320.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0567,2026-07-07,Monitor 4K,4,450.0,1800.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0568,2026-03-03,Laptop Gamer,3,1500.0,4500.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0569,2026-01-30,Audifonos Pro,4,200.0,800.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0570,2026-03-26,Consola Retro,2,350.0,700.0,Región-JP,Sony Corporation,Japan,Tokyo,true,true
+V-0571,2026-07-10,Consola Retro,4,350.0,1400.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0572,2026-05-08,Consola Retro,2,350.0,700.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0573,2026-03-07,Monitor 4K,2,450.0,900.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0574,2026-05-19,Teclado Mecanico,3,120.0,360.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0575,2026-04-26,Audifonos Pro,5,200.0,1000.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0576,2026-06-24,Monitor 4K,3,450.0,1350.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0577,2026-04-09,Laptop Gamer,2,1500.0,3000.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0578,2026-04-27,Mouse Inalambrico,1,80.0,80.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0579,2026-03-07,Teclado Mecanico,5,120.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0580,2026-03-05,Audifonos Pro,5,200.0,1000.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0581,2026-03-29,Monitor 4K,3,450.0,1350.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0582,2026-05-02,Consola Retro,2,350.0,700.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0583,2026-07-29,Monitor 4K,2,450.0,900.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0584,2026-08-20,Teclado Mecanico,5,120.0,600.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0585,2026-07-13,Monitor 4K,2,450.0,900.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0586,2026-08-08,Consola Retro,5,350.0,1750.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0587,2026-07-08,Audifonos Pro,1,200.0,200.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0588,2026-03-18,Mouse Inalambrico,2,80.0,160.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0589,2026-08-14,Teclado Mecanico,5,120.0,600.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0590,2026-05-20,Laptop Gamer,2,1500.0,3000.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0591,2026-04-13,Mouse Inalambrico,2,80.0,160.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0592,2026-04-18,Teclado Mecanico,5,120.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0593,2026-05-25,Mouse Inalambrico,2,80.0,160.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0594,2026-02-21,Mouse Inalambrico,4,80.0,320.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0595,2026-03-05,Laptop Gamer,5,1500.0,7500.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0596,2026-08-25,Monitor 4K,5,450.0,2250.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0597,2026-06-11,Laptop Gamer,4,1500.0,6000.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0598,2026-07-24,Consola Retro,5,350.0,1750.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0599,2026-09-13,Mouse Inalambrico,5,80.0,400.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0600,2026-06-10,Laptop Gamer,3,1500.0,4500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0601,2026-03-22,Teclado Mecanico,5,120.0,600.0,Región-US,Google LLC,USA,New York,true,false
+V-0602,2026-04-10,Audifonos Pro,5,200.0,1000.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0603,2026-05-16,Mouse Inalambrico,3,80.0,240.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0604,2026-01-25,Monitor 4K,5,450.0,2250.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0605,2026-02-28,Laptop Gamer,1,1500.0,1500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0606,2026-06-13,Laptop Gamer,3,1500.0,4500.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0607,2026-03-09,Monitor 4K,5,450.0,2250.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0608,2026-03-20,Laptop Gamer,2,1500.0,3000.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0609,2026-04-10,Mouse Inalambrico,2,80.0,160.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0610,2026-01-15,Mouse Inalambrico,5,80.0,400.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0611,2026-02-01,Laptop Gamer,4,1500.0,6000.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0612,2026-03-19,Teclado Mecanico,4,120.0,480.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0613,2026-01-08,Audifonos Pro,5,200.0,1000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0614,2026-07-28,Audifonos Pro,5,200.0,1000.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0615,2026-03-16,Consola Retro,5,350.0,1750.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0616,2026-08-05,Audifonos Pro,4,200.0,800.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0617,2026-05-01,Laptop Gamer,2,1500.0,3000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0618,2026-01-23,Audifonos Pro,1,200.0,200.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0619,2026-03-18,Consola Retro,2,350.0,700.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0620,2026-05-14,Monitor 4K,5,450.0,2250.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0621,2026-07-31,Monitor 4K,3,450.0,1350.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0622,2026-04-05,Consola Retro,2,350.0,700.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0623,2026-09-04,Consola Retro,5,350.0,1750.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0624,2026-06-10,Laptop Gamer,4,1500.0,6000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0625,2026-06-25,Mouse Inalambrico,5,80.0,400.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0626,2026-01-25,Consola Retro,5,350.0,1750.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0627,2026-07-23,Mouse Inalambrico,1,80.0,80.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0628,2026-05-03,Audifonos Pro,2,200.0,400.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0629,2026-04-03,Laptop Gamer,2,1500.0,3000.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0630,2026-03-13,Laptop Gamer,1,1500.0,1500.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0631,2026-04-20,Laptop Gamer,5,1500.0,7500.0,Región-US,Google LLC,USA,New York,false,true
+V-0632,2026-09-02,Consola Retro,3,350.0,1050.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0633,2026-05-21,Laptop Gamer,4,1500.0,6000.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0634,2026-08-24,Mouse Inalambrico,2,80.0,160.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0635,2026-04-20,Mouse Inalambrico,5,80.0,400.0,Región-US,Google LLC,USA,New York,true,false
+V-0636,2026-02-13,Mouse Inalambrico,2,80.0,160.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0637,2026-09-04,Mouse Inalambrico,1,80.0,80.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0638,2026-01-12,Laptop Gamer,2,1500.0,3000.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0639,2026-05-20,Laptop Gamer,3,1500.0,4500.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0640,2026-02-12,Consola Retro,1,350.0,350.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0641,2026-05-25,Teclado Mecanico,3,120.0,360.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0642,2026-07-27,Mouse Inalambrico,1,80.0,80.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0643,2026-08-25,Mouse Inalambrico,1,80.0,80.0,Región-US,Amazon Web Services,USA,Seattle,true,true
+V-0644,2026-01-03,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0645,2026-08-14,Teclado Mecanico,4,120.0,480.0,Región-US,Google LLC,USA,New York,false,false
+V-0646,2026-06-10,Laptop Gamer,2,1500.0,3000.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0647,2026-05-04,Monitor 4K,5,450.0,2250.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0648,2026-02-01,Monitor 4K,2,450.0,900.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0649,2026-08-24,Laptop Gamer,3,1500.0,4500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0650,2026-03-01,Monitor 4K,5,450.0,2250.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,true
+V-0651,2026-03-15,Laptop Gamer,5,1500.0,7500.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0652,2026-04-23,Monitor 4K,1,450.0,450.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0653,2026-04-03,Teclado Mecanico,4,120.0,480.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0654,2026-01-31,Mouse Inalambrico,1,80.0,80.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0655,2026-04-12,Consola Retro,1,350.0,350.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0656,2026-04-15,Audifonos Pro,3,200.0,600.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0657,2026-04-29,Mouse Inalambrico,1,80.0,80.0,Región-US,Microsoft Corp,USA,Chicago,true,true
+V-0658,2026-09-14,Mouse Inalambrico,3,80.0,240.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0659,2026-05-24,Consola Retro,1,350.0,350.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0660,2026-06-13,Teclado Mecanico,2,120.0,240.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0661,2026-05-02,Monitor 4K,5,450.0,2250.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0662,2026-03-01,Consola Retro,1,350.0,350.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0663,2026-09-04,Laptop Gamer,1,1500.0,1500.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0664,2026-07-18,Audifonos Pro,5,200.0,1000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0665,2026-05-08,Teclado Mecanico,4,120.0,480.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0666,2026-09-04,Laptop Gamer,1,1500.0,1500.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0667,2026-03-04,Consola Retro,2,350.0,700.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,true
+V-0668,2026-06-12,Mouse Inalambrico,4,80.0,320.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0669,2026-05-15,Audifonos Pro,1,200.0,200.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0670,2026-03-18,Audifonos Pro,1,200.0,200.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0671,2026-08-18,Mouse Inalambrico,1,80.0,80.0,Región-US,Google LLC,USA,New York,false,true
+V-0672,2026-08-25,Mouse Inalambrico,4,80.0,320.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0673,2026-08-09,Monitor 4K,2,450.0,900.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0674,2026-05-02,Laptop Gamer,2,1500.0,3000.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0675,2026-07-01,Consola Retro,2,350.0,700.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0676,2026-01-09,Teclado Mecanico,1,120.0,120.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0677,2026-04-17,Teclado Mecanico,5,120.0,600.0,Región-US,Google LLC,USA,New York,false,true
+V-0678,2026-08-05,Teclado Mecanico,4,120.0,480.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0679,2026-06-25,Mouse Inalambrico,3,80.0,240.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0680,2026-05-17,Audifonos Pro,5,200.0,1000.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0681,2026-02-06,Audifonos Pro,1,200.0,200.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0682,2026-01-08,Mouse Inalambrico,2,80.0,160.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0683,2026-06-28,Audifonos Pro,3,200.0,600.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0684,2026-07-25,Mouse Inalambrico,4,80.0,320.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0685,2026-08-08,Monitor 4K,1,450.0,450.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0686,2026-08-25,Consola Retro,1,350.0,350.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0687,2026-03-15,Monitor 4K,2,450.0,900.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,true
+V-0688,2026-01-11,Laptop Gamer,3,1500.0,4500.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0689,2026-07-11,Laptop Gamer,3,1500.0,4500.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0690,2026-05-06,Monitor 4K,2,450.0,900.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0691,2026-02-09,Teclado Mecanico,5,120.0,600.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0692,2026-03-07,Teclado Mecanico,4,120.0,480.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0693,2026-01-20,Teclado Mecanico,1,120.0,120.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0694,2026-08-23,Monitor 4K,4,450.0,1800.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0695,2026-05-08,Audifonos Pro,1,200.0,200.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0696,2026-01-19,Laptop Gamer,3,1500.0,4500.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0697,2026-06-19,Monitor 4K,2,450.0,900.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0698,2026-08-28,Mouse Inalambrico,1,80.0,80.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0699,2026-06-06,Laptop Gamer,3,1500.0,4500.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0700,2026-02-24,Audifonos Pro,4,200.0,800.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0701,2026-06-26,Consola Retro,2,350.0,700.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0702,2026-04-30,Monitor 4K,5,450.0,2250.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0703,2026-05-13,Monitor 4K,4,450.0,1800.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0704,2026-09-11,Audifonos Pro,2,200.0,400.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0705,2026-02-22,Laptop Gamer,1,1500.0,1500.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0706,2026-04-18,Mouse Inalambrico,1,80.0,80.0,Región-US,Google LLC,USA,New York,false,false
+V-0707,2026-06-25,Consola Retro,3,350.0,1050.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0708,2026-07-27,Laptop Gamer,1,1500.0,1500.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0709,2026-04-16,Consola Retro,3,350.0,1050.0,Región-US,Amazon Web Services,USA,Seattle,true,true
+V-0710,2026-08-02,Audifonos Pro,3,200.0,600.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0711,2026-05-04,Mouse Inalambrico,5,80.0,400.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0712,2026-09-01,Audifonos Pro,2,200.0,400.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0713,2026-04-08,Monitor 4K,5,450.0,2250.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0714,2026-03-22,Monitor 4K,1,450.0,450.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0715,2026-06-15,Mouse Inalambrico,5,80.0,400.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0716,2026-03-21,Audifonos Pro,5,200.0,1000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0717,2026-01-26,Consola Retro,2,350.0,700.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0718,2026-07-16,Mouse Inalambrico,2,80.0,160.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0719,2026-09-10,Laptop Gamer,4,1500.0,6000.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0720,2026-05-25,Audifonos Pro,3,200.0,600.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0721,2026-04-03,Mouse Inalambrico,4,80.0,320.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0722,2026-07-05,Laptop Gamer,1,1500.0,1500.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0723,2026-09-09,Mouse Inalambrico,1,80.0,80.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0724,2026-05-04,Monitor 4K,4,450.0,1800.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0725,2026-01-06,Mouse Inalambrico,3,80.0,240.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0726,2026-04-24,Consola Retro,2,350.0,700.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0727,2026-06-13,Teclado Mecanico,3,120.0,360.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0728,2026-03-08,Laptop Gamer,5,1500.0,7500.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0729,2026-01-29,Mouse Inalambrico,1,80.0,80.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0730,2026-08-20,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0731,2026-09-08,Laptop Gamer,3,1500.0,4500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0732,2026-05-03,Mouse Inalambrico,1,80.0,80.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0733,2026-01-05,Audifonos Pro,3,200.0,600.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0734,2026-04-08,Monitor 4K,1,450.0,450.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0735,2026-09-09,Teclado Mecanico,5,120.0,600.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0736,2026-05-19,Audifonos Pro,3,200.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0737,2026-02-05,Monitor 4K,5,450.0,2250.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0738,2026-02-21,Laptop Gamer,1,1500.0,1500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0739,2026-07-05,Monitor 4K,1,450.0,450.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0740,2026-07-15,Mouse Inalambrico,2,80.0,160.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0741,2026-08-24,Mouse Inalambrico,1,80.0,80.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0742,2026-01-25,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0743,2026-06-03,Monitor 4K,5,450.0,2250.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0744,2026-03-14,Laptop Gamer,2,1500.0,3000.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0745,2026-08-17,Audifonos Pro,3,200.0,600.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0746,2026-05-03,Audifonos Pro,3,200.0,600.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0747,2026-02-14,Audifonos Pro,3,200.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0748,2026-03-24,Teclado Mecanico,3,120.0,360.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0749,2026-07-24,Audifonos Pro,5,200.0,1000.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0750,2026-04-26,Mouse Inalambrico,4,80.0,320.0,Región-US,Microsoft Corp,USA,Chicago,true,true
+V-0751,2026-05-24,Monitor 4K,2,450.0,900.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0752,2026-07-18,Audifonos Pro,4,200.0,800.0,Región-US,Google LLC,USA,New York,false,true
+V-0753,2026-08-17,Audifonos Pro,3,200.0,600.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0754,2026-03-21,Mouse Inalambrico,5,80.0,400.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0755,2026-04-20,Consola Retro,1,350.0,350.0,Región-US,Google LLC,USA,New York,false,false
+V-0756,2026-09-14,Laptop Gamer,1,1500.0,1500.0,Región-US,Google LLC,USA,New York,true,false
+V-0757,2026-07-30,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,false,true
+V-0758,2026-07-01,Laptop Gamer,4,1500.0,6000.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0759,2026-07-27,Consola Retro,5,350.0,1750.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0760,2026-02-20,Laptop Gamer,2,1500.0,3000.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0761,2026-07-12,Mouse Inalambrico,3,80.0,240.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,true
+V-0762,2026-07-23,Teclado Mecanico,1,120.0,120.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0763,2026-02-08,Mouse Inalambrico,5,80.0,400.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0764,2026-06-02,Consola Retro,1,350.0,350.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0765,2026-07-20,Monitor 4K,2,450.0,900.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0766,2026-01-23,Audifonos Pro,2,200.0,400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0767,2026-09-10,Laptop Gamer,1,1500.0,1500.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0768,2026-07-12,Laptop Gamer,5,1500.0,7500.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0769,2026-02-12,Monitor 4K,4,450.0,1800.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0770,2026-07-21,Mouse Inalambrico,2,80.0,160.0,Región-US,Microsoft Corp,USA,Chicago,true,true
+V-0771,2026-05-01,Consola Retro,1,350.0,350.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0772,2026-02-08,Teclado Mecanico,4,120.0,480.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0773,2026-05-04,Consola Retro,4,350.0,1400.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0774,2026-05-31,Monitor 4K,5,450.0,2250.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0775,2026-07-14,Consola Retro,1,350.0,350.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0776,2026-03-24,Laptop Gamer,4,1500.0,6000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0777,2026-07-23,Monitor 4K,1,450.0,450.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0778,2026-04-30,Monitor 4K,2,450.0,900.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0779,2026-05-21,Monitor 4K,3,450.0,1350.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0780,2026-02-03,Consola Retro,1,350.0,350.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,true
+V-0781,2026-03-07,Mouse Inalambrico,1,80.0,80.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0782,2026-01-06,Teclado Mecanico,3,120.0,360.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0783,2026-09-16,Monitor 4K,5,450.0,2250.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0784,2026-05-15,Teclado Mecanico,3,120.0,360.0,Región-US,Google LLC,USA,New York,false,true
+V-0785,2026-02-12,Laptop Gamer,5,1500.0,7500.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0786,2026-04-02,Consola Retro,4,350.0,1400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0787,2026-08-15,Audifonos Pro,2,200.0,400.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0788,2026-07-25,Monitor 4K,1,450.0,450.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0789,2026-02-20,Teclado Mecanico,3,120.0,360.0,Región-US,Google LLC,USA,New York,false,false
+V-0790,2026-07-27,Consola Retro,2,350.0,700.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0791,2026-01-05,Laptop Gamer,2,1500.0,3000.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0792,2026-02-01,Teclado Mecanico,4,120.0,480.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0793,2026-01-01,Monitor 4K,5,450.0,2250.0,Región-US,Google LLC,USA,New York,false,true
+V-0794,2026-08-11,Audifonos Pro,2,200.0,400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0795,2026-04-11,Consola Retro,4,350.0,1400.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0796,2026-04-24,Monitor 4K,5,450.0,2250.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0797,2026-03-01,Mouse Inalambrico,2,80.0,160.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0798,2026-05-04,Consola Retro,5,350.0,1750.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0799,2026-03-25,Consola Retro,5,350.0,1750.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0800,2026-01-30,Monitor 4K,2,450.0,900.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0801,2026-04-26,Teclado Mecanico,4,120.0,480.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0802,2026-07-29,Consola Retro,1,350.0,350.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0803,2026-08-08,Laptop Gamer,3,1500.0,4500.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0804,2026-03-25,Laptop Gamer,5,1500.0,7500.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0805,2026-08-07,Monitor 4K,4,450.0,1800.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0806,2026-03-30,Teclado Mecanico,5,120.0,600.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0807,2026-04-08,Teclado Mecanico,5,120.0,600.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0808,2026-04-21,Monitor 4K,2,450.0,900.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0809,2026-03-02,Audifonos Pro,5,200.0,1000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0810,2026-07-19,Laptop Gamer,3,1500.0,4500.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0811,2026-01-20,Audifonos Pro,4,200.0,800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0812,2026-04-18,Teclado Mecanico,3,120.0,360.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0813,2026-01-20,Audifonos Pro,5,200.0,1000.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0814,2026-03-21,Consola Retro,5,350.0,1750.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0815,2026-07-26,Teclado Mecanico,3,120.0,360.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0816,2026-02-26,Laptop Gamer,1,1500.0,1500.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0817,2026-07-28,Audifonos Pro,2,200.0,400.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0818,2026-01-08,Consola Retro,1,350.0,350.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0819,2026-01-17,Consola Retro,1,350.0,350.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0820,2026-06-02,Consola Retro,1,350.0,350.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0821,2026-04-04,Teclado Mecanico,2,120.0,240.0,Región-JP,Sony Corporation,Japan,Tokyo,false,false
+V-0822,2026-06-09,Laptop Gamer,1,1500.0,1500.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0823,2026-08-29,Monitor 4K,4,450.0,1800.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0824,2026-08-08,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0825,2026-05-24,Consola Retro,4,350.0,1400.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0826,2026-02-02,Consola Retro,1,350.0,350.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0827,2026-03-16,Audifonos Pro,4,200.0,800.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0828,2026-07-27,Audifonos Pro,4,200.0,800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0829,2026-02-16,Consola Retro,2,350.0,700.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0830,2026-04-12,Laptop Gamer,2,1500.0,3000.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0831,2026-06-12,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,true,true
+V-0832,2026-02-05,Teclado Mecanico,3,120.0,360.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0833,2026-04-28,Teclado Mecanico,2,120.0,240.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0834,2026-03-10,Teclado Mecanico,5,120.0,600.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0835,2026-03-10,Monitor 4K,1,450.0,450.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0836,2026-08-19,Mouse Inalambrico,2,80.0,160.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0837,2026-02-07,Monitor 4K,3,450.0,1350.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0838,2026-09-01,Audifonos Pro,2,200.0,400.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0839,2026-03-14,Audifonos Pro,1,200.0,200.0,Región-US,Google LLC,USA,New York,false,true
+V-0840,2026-02-16,Mouse Inalambrico,3,80.0,240.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0841,2026-05-29,Laptop Gamer,5,1500.0,7500.0,Región-US,Google LLC,USA,New York,false,false
+V-0842,2026-05-29,Consola Retro,5,350.0,1750.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0843,2026-07-27,Monitor 4K,1,450.0,450.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0844,2026-02-05,Monitor 4K,1,450.0,450.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0845,2026-09-08,Consola Retro,3,350.0,1050.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0846,2026-07-02,Mouse Inalambrico,2,80.0,160.0,Región-US,Google LLC,USA,New York,false,false
+V-0847,2026-04-12,Laptop Gamer,1,1500.0,1500.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0848,2026-07-14,Mouse Inalambrico,5,80.0,400.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0849,2026-03-13,Audifonos Pro,3,200.0,600.0,Región-US,Google LLC,USA,New York,true,false
+V-0850,2026-03-20,Mouse Inalambrico,2,80.0,160.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0851,2026-02-26,Laptop Gamer,4,1500.0,6000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0852,2026-09-09,Teclado Mecanico,5,120.0,600.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0853,2026-05-10,Monitor 4K,4,450.0,1800.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0854,2026-08-07,Teclado Mecanico,1,120.0,120.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0855,2026-03-22,Laptop Gamer,3,1500.0,4500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0856,2026-09-14,Mouse Inalambrico,3,80.0,240.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0857,2026-09-02,Monitor 4K,2,450.0,900.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0858,2026-08-29,Consola Retro,2,350.0,700.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0859,2026-01-07,Mouse Inalambrico,2,80.0,160.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0860,2026-08-02,Consola Retro,4,350.0,1400.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0861,2026-05-19,Audifonos Pro,2,200.0,400.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0862,2026-06-10,Laptop Gamer,4,1500.0,6000.0,Región-US,Microsoft Corp,USA,Chicago,false,false
+V-0863,2026-05-13,Mouse Inalambrico,2,80.0,160.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0864,2026-03-25,Mouse Inalambrico,3,80.0,240.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0865,2026-05-28,Consola Retro,2,350.0,700.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0866,2026-04-03,Consola Retro,5,350.0,1750.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0867,2026-05-06,Mouse Inalambrico,4,80.0,320.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,false
+V-0868,2026-07-18,Consola Retro,1,350.0,350.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0869,2026-05-23,Audifonos Pro,5,200.0,1000.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0870,2026-08-07,Audifonos Pro,1,200.0,200.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,true
+V-0871,2026-02-28,Mouse Inalambrico,3,80.0,240.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0872,2026-05-23,Mouse Inalambrico,1,80.0,80.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0873,2026-09-07,Consola Retro,2,350.0,700.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0874,2026-01-22,Monitor 4K,1,450.0,450.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,true
+V-0875,2026-03-13,Laptop Gamer,4,1500.0,6000.0,Región-US,Google LLC,USA,New York,true,false
+V-0876,2026-01-09,Audifonos Pro,4,200.0,800.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0877,2026-06-14,Teclado Mecanico,3,120.0,360.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0878,2026-06-25,Audifonos Pro,5,200.0,1000.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0879,2026-03-06,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0880,2026-06-19,Audifonos Pro,4,200.0,800.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,true
+V-0881,2026-01-31,Audifonos Pro,3,200.0,600.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0882,2026-06-06,Consola Retro,3,350.0,1050.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0883,2026-02-25,Mouse Inalambrico,5,80.0,400.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0884,2026-01-09,Mouse Inalambrico,1,80.0,80.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0885,2026-02-06,Audifonos Pro,5,200.0,1000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0886,2026-05-04,Audifonos Pro,3,200.0,600.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0887,2026-07-24,Laptop Gamer,5,1500.0,7500.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0888,2026-03-26,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0889,2026-07-26,Consola Retro,3,350.0,1050.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0890,2026-07-30,Audifonos Pro,2,200.0,400.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0891,2026-06-22,Laptop Gamer,1,1500.0,1500.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0892,2026-04-29,Consola Retro,2,350.0,700.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0893,2026-09-03,Mouse Inalambrico,1,80.0,80.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0894,2026-05-28,Teclado Mecanico,4,120.0,480.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,true
+V-0895,2026-05-12,Laptop Gamer,3,1500.0,4500.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0896,2026-04-14,Monitor 4K,5,450.0,2250.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0897,2026-01-22,Audifonos Pro,4,200.0,800.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0898,2026-01-03,Monitor 4K,4,450.0,1800.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0899,2026-07-14,Consola Retro,5,350.0,1750.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0900,2026-05-30,Monitor 4K,3,450.0,1350.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0901,2026-04-10,Monitor 4K,5,450.0,2250.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0902,2026-03-02,Monitor 4K,1,450.0,450.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0903,2026-09-02,Mouse Inalambrico,1,80.0,80.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0904,2026-03-08,Monitor 4K,2,450.0,900.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0905,2026-04-29,Mouse Inalambrico,2,80.0,160.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0906,2026-06-05,Laptop Gamer,1,1500.0,1500.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0907,2026-06-01,Consola Retro,1,350.0,350.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0908,2026-04-27,Mouse Inalambrico,4,80.0,320.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0909,2026-06-16,Consola Retro,4,350.0,1400.0,Región-US,Google LLC,USA,New York,true,false
+V-0910,2026-07-20,Consola Retro,3,350.0,1050.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0911,2026-08-30,Audifonos Pro,4,200.0,800.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0912,2026-04-28,Teclado Mecanico,3,120.0,360.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0913,2026-08-31,Audifonos Pro,1,200.0,200.0,Región-JP,Sony Corporation,Japan,Tokyo,false,true
+V-0914,2026-07-12,Audifonos Pro,3,200.0,600.0,Región-JP,Epson Corp,pais,Nagano,false,false
+V-0915,2026-01-20,Monitor 4K,5,450.0,2250.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0916,2026-02-10,Audifonos Pro,3,200.0,600.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0917,2026-07-22,Mouse Inalambrico,1,80.0,80.0,Región-JP,Sony Corporation,Japan,Tokyo,true,true
+V-0918,2026-07-19,Mouse Inalambrico,3,80.0,240.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0919,2026-02-11,Mouse Inalambrico,5,80.0,400.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,true
+V-0920,2026-04-12,Consola Retro,5,350.0,1750.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0921,2026-06-06,Teclado Mecanico,3,120.0,360.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0922,2026-02-25,Laptop Gamer,3,1500.0,4500.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,false
+V-0923,2026-08-15,Audifonos Pro,2,200.0,400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0924,2026-02-04,Teclado Mecanico,1,120.0,120.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0925,2026-03-23,Monitor 4K,4,450.0,1800.0,Región-US,Amazon Web Services,USA,Seattle,false,false
+V-0926,2026-07-18,Teclado Mecanico,5,120.0,600.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0927,2026-08-20,Consola Retro,5,350.0,1750.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0928,2026-05-24,Audifonos Pro,2,200.0,400.0,Región-US,Google LLC,USA,New York,false,true
+V-0929,2026-03-20,Mouse Inalambrico,4,80.0,320.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0930,2026-03-10,Consola Retro,3,350.0,1050.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0931,2026-01-22,Audifonos Pro,3,200.0,600.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,true,false
+V-0932,2026-01-16,Teclado Mecanico,2,120.0,240.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0933,2026-04-22,Teclado Mecanico,4,120.0,480.0,Región-MX,Femsa Oxxo,Mexico,CDMX,true,false
+V-0934,2026-08-10,Laptop Gamer,4,1500.0,6000.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0935,2026-03-18,Mouse Inalambrico,3,80.0,240.0,Región-MX,Konami,Mexico,Aguascalientes,true,false
+V-0936,2026-08-01,Laptop Gamer,4,1500.0,6000.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0937,2026-01-30,Mouse Inalambrico,1,80.0,80.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0938,2026-03-31,Consola Retro,4,350.0,1400.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,false
+V-0939,2026-02-18,Laptop Gamer,1,1500.0,1500.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0940,2026-02-18,Audifonos Pro,3,200.0,600.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0941,2026-04-24,Monitor 4K,1,450.0,450.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,true
+V-0942,2026-04-27,Laptop Gamer,4,1500.0,6000.0,Región-US,Google LLC,USA,New York,false,false
+V-0943,2026-04-15,Monitor 4K,3,450.0,1350.0,Región-JP,Epson Corp,pais,Nagano,false,true
+V-0944,2026-09-05,Teclado Mecanico,5,120.0,600.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0945,2026-09-17,Monitor 4K,5,450.0,2250.0,Región-US,Uber Technologies,USA,San Francisco,false,true
+V-0946,2026-01-11,Mouse Inalambrico,3,80.0,240.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,true
+V-0947,2026-08-10,Monitor 4K,2,450.0,900.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0948,2026-04-23,Consola Retro,2,350.0,700.0,Región-MX,Cinepolis Corporate,Mexico,Morelia,false,true
+V-0949,2026-06-13,Audifonos Pro,2,200.0,400.0,Región-MX,Konami,Mexico,Aguascalientes,true,true
+V-0950,2026-08-19,Teclado Mecanico,3,120.0,360.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0951,2026-03-23,Laptop Gamer,1,1500.0,1500.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0952,2026-03-26,Mouse Inalambrico,2,80.0,160.0,Región-US,Microsoft Corp,USA,Chicago,true,false
+V-0953,2026-05-25,Teclado Mecanico,5,120.0,600.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0954,2026-03-24,Monitor 4K,2,450.0,900.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0955,2026-03-07,Teclado Mecanico,1,120.0,120.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0956,2026-01-23,Teclado Mecanico,5,120.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,false
+V-0957,2026-07-15,Teclado Mecanico,2,120.0,240.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0958,2026-07-05,Audifonos Pro,2,200.0,400.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,true
+V-0959,2026-01-20,Teclado Mecanico,4,120.0,480.0,Región-ES,Telefonica S.A.,Spain,Madrid,false,false
+V-0960,2026-02-01,Audifonos Pro,4,200.0,800.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0961,2026-04-28,Audifonos Pro,1,200.0,200.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0962,2026-02-19,Audifonos Pro,1,200.0,200.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,true
+V-0963,2026-07-16,Teclado Mecanico,1,120.0,120.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0964,2026-03-31,Mouse Inalambrico,1,80.0,80.0,Región-JP,Epson Corp,pais,Nagano,true,false
+V-0965,2026-05-22,Audifonos Pro,3,200.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0966,2026-08-02,Laptop Gamer,4,1500.0,6000.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0967,2026-02-09,Teclado Mecanico,3,120.0,360.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-0968,2026-04-28,Laptop Gamer,3,1500.0,4500.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0969,2026-05-31,Consola Retro,3,350.0,1050.0,Región-JP,Toyota Motor Corp,Japan,Toyota,true,true
+V-0970,2026-02-02,Monitor 4K,4,450.0,1800.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0971,2026-04-25,Teclado Mecanico,1,120.0,120.0,Región-US,Amazon Web Services,USA,Seattle,true,false
+V-0972,2026-03-30,Teclado Mecanico,2,120.0,240.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0973,2026-03-21,Monitor 4K,2,450.0,900.0,Región-JP,Samsung Electronics,Japan,Yokohama,true,false
+V-0974,2026-06-03,Consola Retro,1,350.0,350.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,false
+V-0975,2026-04-16,Monitor 4K,1,450.0,450.0,Región-US,Epic Games Inc.,USA,Los Angeles,false,true
+V-0976,2026-09-08,Laptop Gamer,3,1500.0,4500.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0977,2026-06-20,Mouse Inalambrico,1,80.0,80.0,Región-US,Google LLC,USA,New York,false,true
+V-0978,2026-03-10,Mouse Inalambrico,4,80.0,320.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,false,false
+V-0979,2026-07-08,Audifonos Pro,5,200.0,1000.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0980,2026-01-31,Monitor 4K,5,450.0,2250.0,Región-JP,Sony Corporation,Japan,Tokyo,true,false
+V-0981,2026-05-30,Monitor 4K,3,450.0,1350.0,Región-US,Google LLC,USA,New York,true,false
+V-0982,2026-04-17,Consola Retro,3,350.0,1050.0,Región-ES,Telefonica S.A.,Spain,Madrid,true,false
+V-0983,2026-06-16,Teclado Mecanico,1,120.0,120.0,Región-US,Uber Technologies,USA,San Francisco,false,false
+V-0984,2026-03-24,Laptop Gamer,4,1500.0,6000.0,Región-MX,Femsa Oxxo,Mexico,CDMX,false,true
+V-0985,2026-05-26,Teclado Mecanico,2,120.0,240.0,Región-JP,Sony Corporation,Japan,Tokyo,true,true
+V-0986,2026-08-16,Teclado Mecanico,5,120.0,600.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0987,2026-04-25,Audifonos Pro,1,200.0,200.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0988,2026-05-13,Teclado Mecanico,2,120.0,240.0,Región-US,Amazon Web Services,USA,Seattle,false,true
+V-0989,2026-07-20,Mouse Inalambrico,2,80.0,160.0,Región-JP,Toyota Motor Corp,Japan,Toyota,false,false
+V-0990,2026-07-14,Laptop Gamer,1,1500.0,1500.0,Región-JP,Nintendo Co. Ltd.,Japan,Kyoto,true,false
+V-0991,2026-04-04,Consola Retro,2,350.0,700.0,Región-US,Uber Technologies,USA,San Francisco,true,true
+V-0992,2026-07-30,Monitor 4K,5,450.0,2250.0,Región-MX,Konami,Mexico,Aguascalientes,false,false
+V-0993,2026-02-02,Mouse Inalambrico,3,80.0,240.0,Región-JP,Samsung Electronics,Japan,Yokohama,false,true
+V-0994,2026-01-18,Monitor 4K,3,450.0,1350.0,Región-US,Uber Technologies,USA,San Francisco,true,false
+V-0995,2026-02-13,Consola Retro,3,350.0,1050.0,Región-US,Microsoft Corp,USA,Chicago,false,true
+V-0996,2026-07-20,Audifonos Pro,3,200.0,600.0,Región-US,Epic Games Inc.,USA,Los Angeles,true,false
+V-0997,2026-07-16,Consola Retro,2,350.0,700.0,Región-US,Amazon Web Services,USA,Seattle,true,true
+V-0998,2026-03-17,Audifonos Pro,2,200.0,400.0,Región-JP,Epson Corp,pais,Nagano,true,true
+V-0999,2026-02-14,Teclado Mecanico,5,120.0,600.0,Región-MX,Konami,Mexico,Aguascalientes,false,true
+V-1000,2026-01-19,Laptop Gamer,5,1500.0,7500.0,Región-US,Uber Technologies,USA,San Francisco,false,true
