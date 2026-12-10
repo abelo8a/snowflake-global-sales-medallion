@@ -60,6 +60,7 @@ flowchart LR
 * **Performance Tuning & FinOps:** Query Profile diagnostics, 24h **Query Result Cache**, **Micro-partition** depth analysis (`SYSTEM$CLUSTERING_INFORMATION`), **Clustering Keys**, and `XSMALL` Virtual Warehouses with `AUTO_SUSPEND = 60`
 * **Event-Driven Stage Ingestion:** Automated file detection via Stage Directory Tables (`ENABLE = TRUE`), `STREAM ON STAGE`, and chained DAG `TASKS` (`AFTER`).
 * **Cross-Platform Lakehouse Integration:** PySpark ETL pipeline running on Databricks Serverless connected to Snowflake via `snowflake-connector-python` batch execution.
+* **Slowly Changing Dimensions (SCD Type 2):** Native historical tracking in SQL using `STREAMS` (`METADATA$ISUPDATE`) and a single-pass `MERGE` with surrogate keys (`AUTOINCREMENT`) and validity timestamps (`fecha_inicio`, `fecha_fin`, `es_vigente`).
 
 
 ### 📂 Repository Structure
@@ -80,6 +81,7 @@ snowflake-global-sales-medallion/
 │   ├── 07a_dynamic_tables_pipeline.sql               # Declarative ETL pipeline with chained Dynamic Tables
 │   ├── 08_optimizacion_query_profile_clustering.sql  # 2M-row benchmark: Query Profile, Result Cache & Clustering
 │   └── 09_auto_ingesta_stream_on_stage.sql  		  # Even-driven ingestion via Stream on Stage & chained tasks
+│   └── 11_scd_tipo2_streams_merge.sql                # Native Slowly Changing Dimension (SCD Type 2) via Streams & MERGE
 └── databricks/
     └── 10_databricks_to_snowflake_etl.py             # Cross-platform PySpark ETL from Databricks to Snowflake
 └── snowpark/
@@ -124,6 +126,7 @@ Proyecto práctico de Ingeniería de Datos construido en **Snowflake** que simul
 * **Optimización de Rendimiento y FinOps:** Diagnóstico en **Query Profile**, **Query Result Cache** (24h), análisis de micro-particiones (`SYSTEM$CLUSTERING_INFORMATION`), **Clustering Keys** y Virtual Warehouses `XSMALL` con `AUTO_SUSPEND = 60`
 * **Ingesta Automática en Stage:** Detección de archivos nuevos mediante Directory Tables, `STREAM ON STAGE` y tareas encadenadas (`AFTER`) desde el momento de la subida.
 * **Integración Multiplataforma (Databricks):** Pipeline PySpark ejecutado en Databricks Serverless escribiendo directamente en Snowflake mediante el conector oficial de Python.
+* **Dimensiones Lentamente Cambiantes (SCD Tipo 2):** Trazabilidad histórica nativa en SQL mediante `STREAMS` (`METADATA$ISUPDATE`) y un `MERGE` de un solo paso con claves subrogadas (`AUTOINCREMENT`) y control de vigencia (`fecha_inicio`, `fecha_fin`, `es_vigente`).
 
 
 ### 💡 Decisiones Técnicas y de Negocio Destacadas
