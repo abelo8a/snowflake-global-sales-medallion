@@ -61,6 +61,7 @@ flowchart LR
 * **Event-Driven Stage Ingestion:** Automated file detection via Stage Directory Tables (`ENABLE = TRUE`), `STREAM ON STAGE`, and chained DAG `TASKS` (`AFTER`).
 * **Cross-Platform Lakehouse Integration:** PySpark ETL pipeline running on Databricks Serverless connected to Snowflake via `snowflake-connector-python` batch execution.
 * **Slowly Changing Dimensions (SCD Type 2):** Native historical tracking in SQL using `STREAMS` (`METADATA$ISUPDATE`) and a single-pass `MERGE` with surrogate keys (`AUTOINCREMENT`) and validity timestamps (`fecha_inicio`, `fecha_fin`, `es_vigente`).
+* **Proactive FinOps Governance:** Implemented `RESOURCE MONITORS` (`RM_PRACTICA_ETL_MENSUAL`) attached to `WH_PRACTICA_ETL` with tiered credit thresholds (`75% NOTIFY`, `90% SUSPEND`, `100% SUSPEND_IMMEDIATE`) to prevent budget overruns.
 
 
 ### 📂 Repository Structure
@@ -80,8 +81,9 @@ snowflake-global-sales-medallion/
 │   ├── 06_gobernanza_row_level_security.sql          # Regional Row-Level Security (RLS) via Secure Views
 │   ├── 07a_dynamic_tables_pipeline.sql               # Declarative ETL pipeline with chained Dynamic Tables
 │   ├── 08_optimizacion_query_profile_clustering.sql  # 2M-row benchmark: Query Profile, Result Cache & Clustering
-│   └── 09_auto_ingesta_stream_on_stage.sql  		  # Even-driven ingestion via Stream on Stage & chained tasks
-│   └── 11_scd_tipo2_streams_merge.sql                # Native Slowly Changing Dimension (SCD Type 2) via Streams & MERGE
+│   ├── 09_auto_ingesta_stream_on_stage.sql  		  # Even-driven ingestion via Stream on Stage & chained tasks
+│   ├── 11_scd_tipo2_streams_merge.sql                # Native Slowly Changing Dimension (SCD Type 2) via Streams & MERGE
+│   └── 12_finops_resource_monitors.sql               # Proactive FinOps budget control via Resource Monitors & triggers
 └── databricks/
     └── 10_databricks_to_snowflake_etl.py             # Cross-platform PySpark ETL from Databricks to Snowflake
 └── snowpark/
@@ -127,6 +129,7 @@ Proyecto práctico de Ingeniería de Datos construido en **Snowflake** que simul
 * **Ingesta Automática en Stage:** Detección de archivos nuevos mediante Directory Tables, `STREAM ON STAGE` y tareas encadenadas (`AFTER`) desde el momento de la subida.
 * **Integración Multiplataforma (Databricks):** Pipeline PySpark ejecutado en Databricks Serverless escribiendo directamente en Snowflake mediante el conector oficial de Python.
 * **Dimensiones Lentamente Cambiantes (SCD Tipo 2):** Trazabilidad histórica nativa en SQL mediante `STREAMS` (`METADATA$ISUPDATE`) y un `MERGE` de un solo paso con claves subrogadas (`AUTOINCREMENT`) y control de vigencia (`fecha_inicio`, `fecha_fin`, `es_vigente`).
+* **Gobernanza FinOps Proactiva:** Implementación de `RESOURCE MONITORS` (`RM_PRACTICA_ETL_MENSUAL`) vinculados a `WH_PRACTICA_ETL` con umbrales escalonados de créditos (`75% NOTIFY`, `90% SUSPEND`, `100% SUSPEND_IMMEDIATE`) para proteger el presupuesto.
 
 
 ### 💡 Decisiones Técnicas y de Negocio Destacadas
