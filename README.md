@@ -62,6 +62,7 @@ flowchart LR
 * **Cross-Platform Lakehouse Integration:** PySpark ETL pipeline running on Databricks Serverless connected to Snowflake via `snowflake-connector-python` batch execution.
 * **Slowly Changing Dimensions (SCD Type 2):** Native historical tracking in SQL using `STREAMS` (`METADATA$ISUPDATE`) and a single-pass `MERGE` with surrogate keys (`AUTOINCREMENT`) and validity timestamps (`fecha_inicio`, `fecha_fin`, `es_vigente`).
 * **Proactive FinOps Governance:** Implemented `RESOURCE MONITORS` (`RM_PRACTICA_ETL_MENSUAL`) attached to `WH_PRACTICA_ETL` with tiered credit thresholds (`75% NOTIFY`, `90% SUSPEND`, `100% SUSPEND_IMMEDIATE`) to prevent budget overruns.
+* **Zero-Copy Secure Data Sharing:** Configured an outbound `SHARE` (`SHARE_KPIS_VENTAS_GLOBALES`) exposing aggregated `GOLD` metrics via a `SECURE VIEW` (`VW_SECURE_PARTNER_KPIS`) to external partners without duplicating storage.
 
 
 ### 📂 Repository Structure
@@ -83,7 +84,8 @@ snowflake-global-sales-medallion/
 │   ├── 08_optimizacion_query_profile_clustering.sql  # 2M-row benchmark: Query Profile, Result Cache & Clustering
 │   ├── 09_auto_ingesta_stream_on_stage.sql  		  # Even-driven ingestion via Stream on Stage & chained tasks
 │   ├── 11_scd_tipo2_streams_merge.sql                # Native Slowly Changing Dimension (SCD Type 2) via Streams & MERGE
-│   └── 12_finops_resource_monitors.sql               # Proactive FinOps budget control via Resource Monitors & triggers
+│   ├── 12_finops_resource_monitors.sql               # Proactive FinOps budget control via Resource Monitors & triggers
+│   └── 13_secure_data_sharing.sql                    # Zero-copy external data sharing via Outbound Share & Secure View
 └── databricks/
     └── 10_databricks_to_snowflake_etl.py             # Cross-platform PySpark ETL from Databricks to Snowflake
 └── snowpark/
@@ -130,6 +132,7 @@ Proyecto práctico de Ingeniería de Datos construido en **Snowflake** que simul
 * **Integración Multiplataforma (Databricks):** Pipeline PySpark ejecutado en Databricks Serverless escribiendo directamente en Snowflake mediante el conector oficial de Python.
 * **Dimensiones Lentamente Cambiantes (SCD Tipo 2):** Trazabilidad histórica nativa en SQL mediante `STREAMS` (`METADATA$ISUPDATE`) y un `MERGE` de un solo paso con claves subrogadas (`AUTOINCREMENT`) y control de vigencia (`fecha_inicio`, `fecha_fin`, `es_vigente`).
 * **Gobernanza FinOps Proactiva:** Implementación de `RESOURCE MONITORS` (`RM_PRACTICA_ETL_MENSUAL`) vinculados a `WH_PRACTICA_ETL` con umbrales escalonados de créditos (`75% NOTIFY`, `90% SUSPEND`, `100% SUSPEND_IMMEDIATE`) para proteger el presupuesto.
+* **Compartición Segura de Datos (Secure Data Sharing):** Configuración de un objeto `SHARE` saliente (`SHARE_KPIS_VENTAS_GLOBALES`) exponiendo métricas agregadas de `GOLD` mediante una `SECURE VIEW` (`VW_SECURE_PARTNER_KPIS`) a socios externos sin duplicar almacenamiento.
 
 
 ### 💡 Decisiones Técnicas y de Negocio Destacadas
