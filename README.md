@@ -63,6 +63,7 @@ flowchart LR
 * **Slowly Changing Dimensions (SCD Type 2):** Native historical tracking in SQL using `STREAMS` (`METADATA$ISUPDATE`) and a single-pass `MERGE` with surrogate keys (`AUTOINCREMENT`) and validity timestamps (`fecha_inicio`, `fecha_fin`, `es_vigente`).
 * **Proactive FinOps Governance:** Implemented `RESOURCE MONITORS` (`RM_PRACTICA_ETL_MENSUAL`) attached to `WH_PRACTICA_ETL` with tiered credit thresholds (`75% NOTIFY`, `90% SUSPEND`, `100% SUSPEND_IMMEDIATE`) to prevent budget overruns.
 * **Zero-Copy Secure Data Sharing:** Configured an outbound `SHARE` (`SHARE_KPIS_VENTAS_GLOBALES`) exposing aggregated `GOLD` metrics via a `SECURE VIEW` (`VW_SECURE_PARTNER_KPIS`) to external partners without duplicating storage.
+* **Cloud Auto-Ingestion (Snowpipe & ADLS Gen2):** Architecture blueprint using `STORAGE INTEGRATION`, Azure Event Grid `NOTIFICATION INTEGRATION`, and `AUTO_INGEST` pipes.
 
 
 ### 📂 Repository Structure
@@ -85,7 +86,8 @@ snowflake-global-sales-medallion/
 │   ├── 09_auto_ingesta_stream_on_stage.sql  		  # Even-driven ingestion via Stream on Stage & chained tasks
 │   ├── 11_scd_tipo2_streams_merge.sql                # Native Slowly Changing Dimension (SCD Type 2) via Streams & MERGE
 │   ├── 12_finops_resource_monitors.sql               # Proactive FinOps budget control via Resource Monitors & triggers
-│   └── 13_secure_data_sharing.sql                    # Zero-copy external data sharing via Outbound Share & Secure View
+│   ├── 13_secure_data_sharing.sql                    # Zero-copy external data sharing via Outbound Share & Secure View
+│   └── 14_snowpipe_azure_adls_gen2.sql               # Serverless auto-ingest blueprint from Azure ADLS Gen2 & Event Grid
 └── databricks/
     └── 10_databricks_to_snowflake_etl.py             # Cross-platform PySpark ETL from Databricks to Snowflake
 └── snowpark/
@@ -133,6 +135,7 @@ Proyecto práctico de Ingeniería de Datos construido en **Snowflake** que simul
 * **Dimensiones Lentamente Cambiantes (SCD Tipo 2):** Trazabilidad histórica nativa en SQL mediante `STREAMS` (`METADATA$ISUPDATE`) y un `MERGE` de un solo paso con claves subrogadas (`AUTOINCREMENT`) y control de vigencia (`fecha_inicio`, `fecha_fin`, `es_vigente`).
 * **Gobernanza FinOps Proactiva:** Implementación de `RESOURCE MONITORS` (`RM_PRACTICA_ETL_MENSUAL`) vinculados a `WH_PRACTICA_ETL` con umbrales escalonados de créditos (`75% NOTIFY`, `90% SUSPEND`, `100% SUSPEND_IMMEDIATE`) para proteger el presupuesto.
 * **Compartición Segura de Datos (Secure Data Sharing):** Configuración de un objeto `SHARE` saliente (`SHARE_KPIS_VENTAS_GLOBALES`) exponiendo métricas agregadas de `GOLD` mediante una `SECURE VIEW` (`VW_SECURE_PARTNER_KPIS`) a socios externos sin duplicar almacenamiento.
+* **Ingesta Continua en la Nube (Snowpipe y ADLS Gen2):** Plantilla de arquitectura con `STORAGE INTEGRATION`, `NOTIFICATION INTEGRATION` (Azure Event Grid) y pipes con `AUTO_INGEST`.
 
 
 ### 💡 Decisiones Técnicas y de Negocio Destacadas
