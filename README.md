@@ -58,6 +58,9 @@ flowchart LR
 * **Resilience & DevOps:** Instant QA environments via `ZERO-COPY CLONING` and disaster recovery with `TIME TRAVEL` (`BEFORE STATEMENT`)
 * **Governance & Security:** Role-Based Access Control (**RBAC**) and **Row-Level Security (RLS)** via `SECURE VIEWS` (`ROL_GERENTE_MEXICO` restricted to `Región-Mx`)
 * **Performance Tuning & FinOps:** Query Profile diagnostics, 24h **Query Result Cache**, **Micro-partition** depth analysis (`SYSTEM$CLUSTERING_INFORMATION`), **Clustering Keys**, and `XSMALL` Virtual Warehouses with `AUTO_SUSPEND = 60`
+* **Event-Driven Stage Ingestion:** Automated file detection via Stage Directory Tables (`ENABLE = TRUE`), `STREAM ON STAGE`, and chained DAG `TASKS` (`AFTER`).
+* **Cross-Platform Lakehouse Integration:** PySpark ETL pipeline running on Databricks Serverless connected to Snowflake via `snowflake-connector-python` batch execution.
+
 
 ### 📂 Repository Structure
 
@@ -75,7 +78,10 @@ snowflake-global-sales-medallion/
 │   ├── 05_cloning_y_time_travel_recovery.sql         # Instant QA cloning & Time Travel recovery simulation
 │   ├── 06_gobernanza_row_level_security.sql          # Regional Row-Level Security (RLS) via Secure Views
 │   ├── 07a_dynamic_tables_pipeline.sql               # Declarative ETL pipeline with chained Dynamic Tables
-│   └── 08_optimizacion_query_profile_clustering.sql  # 2M-row benchmark: Query Profile, Result Cache & Clustering
+│   ├── 08_optimizacion_query_profile_clustering.sql  # 2M-row benchmark: Query Profile, Result Cache & Clustering
+│   └── 09_auto_ingesta_stream_on_stage.sql  		  # Even-driven ingestion via Stream on Stage & chained tasks
+└── databricks/
+    └── 10_databricks_to_snowflake_etl.py             # Cross-platform PySpark ETL from Databricks to Snowflake
 └── snowpark/
     └── 07b_snowpark_python.py                        # Customer tiering & per-country ranking via Window Functions
 ```
@@ -116,6 +122,9 @@ Proyecto práctico de Ingeniería de Datos construido en **Snowflake** que simul
 * **Resiliencia y DevOps:** Ambientes QA mediante `ZERO-COPY CLONING` y recuperación con `TIME TRAVEL`
 * **Gobernanza y Seguridad:** **RBAC** y **Row-Level Security (RLS)** mediante `SECURE VIEWS`
 * **Optimización de Rendimiento y FinOps:** Diagnóstico en **Query Profile**, **Query Result Cache** (24h), análisis de micro-particiones (`SYSTEM$CLUSTERING_INFORMATION`), **Clustering Keys** y Virtual Warehouses `XSMALL` con `AUTO_SUSPEND = 60`
+* **Ingesta Automática en Stage:** Detección de archivos nuevos mediante Directory Tables, `STREAM ON STAGE` y tareas encadenadas (`AFTER`) desde el momento de la subida.
+* **Integración Multiplataforma (Databricks):** Pipeline PySpark ejecutado en Databricks Serverless escribiendo directamente en Snowflake mediante el conector oficial de Python.
+
 
 ### 💡 Decisiones Técnicas y de Negocio Destacadas
 
