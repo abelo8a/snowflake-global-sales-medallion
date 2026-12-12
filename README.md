@@ -104,6 +104,18 @@ snowflake-global-sales-medallion/
 4. **Snowpark Window Functions:** In-engine window calculations (`dense_rank()`) for multi-country customer tiering.
 5. **Data-Driven Clustering Strategy:** Benchmarked 2M synthetic rows to validate micro-partition pruning via `CLUSTER BY (fecha_orden, pais)` in the **Query Profile**.
 
+---
+
+## 📊 Business Intelligence Layer (Power BI) / Capa de Business Intelligence
+
+Interactive 2-page executive and operational dashboard connected directly to Snowflake's curated Silver layer (`DB_GLOBAL_SALES.SILVER.VENTAS_GLOBAL_LIMPIAS`).
+
+Dashboard ejecutivo y operativo interactivo de 2 páginas conectado directamente a la capa curada Silver de Snowflake (`DB_GLOBAL_SALES.SILVER.VENTAS_GLOBAL_LIMPIAS`).
+
+👉 **[View full documentation, Star Schema & DAX formulas in `/powerbi/README.md` / Ver documentación completa, modelo estrella y fórmulas DAX](powerbi/README.md)**
+
+
+
 ### 🚀 How to Reproduce
 
 1. Run the SQL scripts in `sql/` sequentially (`01` through `08`) inside Snowsight.
