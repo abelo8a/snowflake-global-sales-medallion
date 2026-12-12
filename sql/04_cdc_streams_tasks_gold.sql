@@ -7,6 +7,13 @@ CREATE OR REPLACE STREAM BRONZE.STR_RAW_VENTAS_GLOBAL
 ON TABLE BRONZE.RAW_VENTAS_GLOBAL 
 APPEND_ONLY = TRUE;
 
+--CRON schedule examples for production tasks
+--• 0 6 * * * America/Mexico_City → Todos los días a las 6:00 AM.
+--• 0 */4 * * * America/Mexico_City → Cada 4 horas (00:00, 04:00, 08:00...).
+--• 0 8 * * 1-5 America/Mexico_City → De lunes a viernes a las 8:00 AM (ignora fines de semana).
+
+--SCHEDULE = 'USING CRON 0 6 * * * America/Mexico_City'
+
 -- 2. Crear la Task automatizada que aplica nuestras reglas de calidad y actualiza SILVER
 CREATE OR REPLACE TASK SILVER.TSK_PROCESAR_VENTAS_GLOBAL
   WAREHOUSE = WH_PRACTICA_ETL
