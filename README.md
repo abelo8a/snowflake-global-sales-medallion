@@ -94,6 +94,13 @@ snowflake-global-sales-medallion/
     └── 10_databricks_to_snowflake_etl.py             # Cross-platform PySpark ETL from Databricks to Snowflake
 └── snowpark/
     └── 07b_snowpark_python.py                        # Customer tiering & per-country ranking via Window Functions
+├── 📂 images/
+│   ├── powerbi_executive_overview.png
+│   └── powerbi_customer_operations.png
+└── 📂 power-bi/                        # Business Intelligence & Analytics Layer / Capa de BI
+    ├── README.md                      # Dashboard documentation & visuals / Documentación del reporte
+    ├── dax_measures.md                # Complete DAX formulas catalog / Catálogo de medidas DAX
+    └── global_sales_report.pbix       # Power BI Desktop report file / Archivo del reporte
 ```
 
 ### 💡 Key Engineering & Business Decisions
@@ -112,8 +119,7 @@ Interactive 2-page executive and operational dashboard connected directly to Sno
 
 Dashboard ejecutivo y operativo interactivo de 2 páginas conectado directamente a la capa curada Silver de Snowflake (`DB_GLOBAL_SALES.SILVER.VENTAS_GLOBAL_LIMPIAS`).
 
-👉 **[View full documentation, Star Schema & DAX formulas in `/powerbi/README.md` / Ver documentación completa, modelo estrella y fórmulas DAX](powerbi/README.md)**
-
+👉 **[View full documentation, Star Schema & DAX formulas in `/power-bi/README.md` / Ver documentación completa, modelo estrella y fórmulas DAX](power-bi/README.md)**
 
 
 ### 🚀 How to Reproduce
