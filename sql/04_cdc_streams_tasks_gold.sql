@@ -115,3 +115,12 @@ SELECT
     SUM(CASE WHEN estado_orden = 'Venta Efectiva' THEN total_venta ELSE 0 END) AS ingresos_netos
 FROM SILVER.VENTAS_GLOBAL_LIMPIAS
 GROUP BY producto_categoria;
+
+-- ============================================================================
+-- 5. FINOPS & LIMPIEZA (Ejecutar al finalizar las pruebas de laboratorio)
+-- ============================================================================
+-- Suspender la Task para evitar ejecuciones innecesarias cada minuto:
+-- ALTER TASK SILVER.TSK_PROCESAR_VENTAS_GLOBAL SUSPEND;
+
+-- Verificar que la Task esté en estado 'SUSPENDED':
+-- SHOW TASKS IN SCHEMA SILVER;
